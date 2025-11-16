@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "37653403702",
+    "project_id": "massas-delivery",
+    "storage_bucket": "massas-delivery.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:37653403702:android:aa0f06c4103b79562ae097",
+        "android_client_info": {
+          "package_name": "com.example.massas_delivery_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "37653403702-f159i773si73c5uclmkngn3sm9ojt6de.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIvh4Qb5P3hTg9hu7aWZ0NXcsXrc38bjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "37653403702-f159i773si73c5uclmkngn3sm9ojt6de.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "37653403702-7m4rppo77kra42mren07fjndi7e2j9id.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.massasDeliveryApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
